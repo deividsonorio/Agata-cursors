@@ -22,7 +22,9 @@ Sizes: 18, 24, 32, 48, 64 and 72.
 
 ## Installation
 
-Extract the package of the theme you want to `~/.icons`:
+Download the package of the theme you want from the
+[Releases page](https://github.com/deividsonorio/Agata-cursors/releases/latest)
+and extract it to `~/.icons`:
 
 ```bash
 mkdir -p ~/.icons
